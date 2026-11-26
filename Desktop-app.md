@@ -1,6 +1,9 @@
 HDD Studio is a native Qt 6 app. Start it with `./run.sh` (or from the application menu, see [Installation](Installation)). It opens the last workspace you used; `./run.sh --desktop --workspace DIR` opens another one, and `--theme light|dark|system` overrides the theme for one session.
 
-![A simulation with its latest run](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/simulation.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/simulation-dark.png">
+  <img src="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/simulation.png" alt="A simulation with its latest run">
+</picture>
 
 ## The window
 
@@ -10,7 +13,7 @@ HDD Studio is a native Qt 6 app. Start it with `./run.sh` (or from the applicati
 - **Console, Jobs, Problems** (bottom): the live log of the followed job, every job with its state and progress, and the validation errors of open simulations. Double-click a problem to jump to its field.
 - **Help** (right, opened with F1): the documentation, opened at the parameter that has the focus.
 
-Every panel can be moved, floated, tabbed or closed; **View → Reset layout** restores the default, and the layout is remembered between sessions. **View → Theme** switches between light, dark and the system setting.
+Every panel can be moved, floated, tabbed or closed; **View → Reset layout** restores the default, and the layout is remembered between sessions. The sun/moon button at the right end of the tool bar (Ctrl+Shift+L) switches between the light and dark themes; **View → Theme** also offers following the system setting.
 
 ## Pages
 
@@ -31,11 +34,17 @@ Every panel can be moved, floated, tabbed or closed; **View → Reset layout** r
 
 Editing the coarsening limits: the preview recomputes every level as you type, and says so when a range cannot be reached.
 
-![The coarsening preview following edits to the limits](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/coarsening-preview.gif)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/coarsening-preview-dark.gif">
+  <img src="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/coarsening-preview.gif" alt="The coarsening preview following edits to the limits">
+</picture>
 
 Comparing two runs of a simulation: their locality curves overlaid, their KPIs side by side.
 
-![Two runs compared](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/compare-runs.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/compare-runs-dark.png">
+  <img src="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/compare-runs.png" alt="Two runs compared">
+</picture>
 
 ## Editing
 
@@ -43,7 +52,10 @@ Parameter edits are kept in memory until you save (**Ctrl+S**). The header shows
 
 ## Jobs
 
-![Running a simulation: live log, then the finished run](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-simulation.gif)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-simulation-dark.gif">
+  <img src="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-simulation.gif" alt="Running a simulation: live log, then the finished run">
+</picture>
 
 Simulations, batches and tuning studies run as separate processes, so the window stays responsive and a job can be stopped at any time (**Shift+F5** stops the job shown in the console). Each job keeps a record and a log in `<workspace>/.hdd/jobs/` (a batch's log is `batch/runs/<batch>/batch.log`).
 
@@ -51,7 +63,10 @@ Jobs keep running when you quit: the app asks whether to keep them running (the 
 
 The status bar shows the followed job's stage and progress: pipeline stage for a simulation, cases for a batch, trials for a tuning study.
 
-![A failed run explains why](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-failed.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-failed-dark.png">
+  <img src="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-failed.png" alt="A failed run explains why">
+</picture>
 
 ## Shortcuts
 
@@ -66,9 +81,19 @@ The status bar shows the followed job's stage and progress: pipeline stage for a
 | Ctrl+Shift+N | New simulation |
 | Ctrl+N / Ctrl+O | New / open workspace |
 | Ctrl+R | Reload the workspace from disk |
+| Ctrl+Shift+L | Switch between the light and dark themes |
 
-![Help panel](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/help.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/help-dark.png">
+  <img src="https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/help.png" alt="Help panel">
+</picture>
 
-The dark theme uses the same layout and colours for data:
+## Dark theme
 
-![Dark theme](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-dark.png)
+The dark theme keeps the layout and the colours of the data; only the surfaces change. The pictures on this page follow your GitHub theme; here are the dark captures for everyone:
+
+![A run in the dark theme](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-dark.png)
+
+![Running a simulation in the dark theme](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/run-simulation-dark.gif)
+
+![The coarsening preview in the dark theme](https://raw.githubusercontent.com/wiki/orlandomotapires/hybrid_domain_decomposition/images/coarsening-preview-dark.gif)
